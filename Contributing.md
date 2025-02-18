@@ -21,5 +21,5 @@ We welcome contributions to the FBI Agent Management Game! To contribute, please
 3. Be ready for feedback: Address any comments or requested changes by reviewers.
 
 ## Reporting Issues
-- Please check the [issue tracker](https://github.com/IIIA-KO/Trendlink/issues) before submitting new issues to avoid duplicates.
+- Please check the [issue tracker](https://github.com/IIIA-KO/fbi-agent-game/issues) before submitting new issues to avoid duplicates.
 - Include as much detail as possible, such as platform, browser, and steps to reproduce the issue.
