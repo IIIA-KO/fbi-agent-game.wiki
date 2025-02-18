@@ -10,3 +10,8 @@
 
 - Angular 19
 - TypeScript
+
+## Deployment
+
+- Docker
+- Docker Compose
